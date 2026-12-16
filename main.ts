@@ -9,7 +9,7 @@ function dibujaPixel (color: string) {
         strip.shift(1)
     } else if (color == "2") {
         // Rojo
-        strip.setPixelColor(0, neopixel.rgb(33, 33, 255))
+        strip.setPixelColor(0, neopixel.rgb(0, 0, 255))
         strip.shift(1)
     } else if (color == "3") {
         // Rosa
@@ -17,11 +17,11 @@ function dibujaPixel (color: string) {
         strip.shift(1)
     } else if (color == "4") {
         // Naranja
-        strip.setPixelColor(0, neopixel.rgb(129, 53, 255))
+        strip.setPixelColor(0, neopixel.rgb(128, 53, 255))
         strip.shift(1)
     } else if (color == "5") {
         // Amarillo
-        strip.setPixelColor(0, neopixel.rgb(246, 9, 255))
+        strip.setPixelColor(0, neopixel.rgb(255, 0, 255))
         strip.shift(1)
     } else if (color == "6") {
         // Teal
@@ -29,11 +29,11 @@ function dibujaPixel (color: string) {
         strip.shift(1)
     } else if (color == "7") {
         // Verde
-        strip.setPixelColor(0, neopixel.rgb(220, 82, 120))
+        strip.setPixelColor(0, neopixel.rgb(255, 0, 0))
         strip.shift(1)
     } else if (color == "8") {
         // Azul
-        strip.setPixelColor(0, neopixel.rgb(63, 173, 0))
+        strip.setPixelColor(0, neopixel.rgb(0, 255, 0))
         strip.shift(1)
     } else if (color == "9") {
         // Turquesa
@@ -41,23 +41,23 @@ function dibujaPixel (color: string) {
         strip.shift(1)
     } else if (color == "a") {
         // Morado
-        strip.setPixelColor(0, neopixel.rgb(46, 197, 142))
+        strip.setPixelColor(0, neopixel.rgb(46, 187, 142))
         strip.shift(1)
     } else if (color == "b") {
         // Marrón
-        strip.setPixelColor(0, neopixel.rgb(131, 159, 164))
+        strip.setPixelColor(0, neopixel.rgb(131, 158, 164))
         strip.shift(1)
     } else if (color == "c") {
         // Morado oscuro
-        strip.setPixelColor(0, neopixel.rgb(64, 108, 92))
+        strip.setPixelColor(0, neopixel.rgb(64, 108, 82))
         strip.shift(1)
     } else if (color == "d") {
         // Rosa
-        strip.setPixelColor(0, neopixel.rgb(205, 196, 229))
+        strip.setPixelColor(0, neopixel.rgb(205, 186, 228))
         strip.shift(1)
     } else if (color == "e") {
         // Marrón
-        strip.setPixelColor(0, neopixel.rgb(70, 61, 145))
+        strip.setPixelColor(0, neopixel.rgb(50, 15, 90))
         strip.shift(1)
     }
 }
@@ -111,7 +111,7 @@ let tamañoPantalla = 0
 let img2 = 0
 let img1 = 0
 let cont = 0
-let lista_imagenes: string[] = []
+let lista_imagenes: number[] = []
 let strip: neopixel.Strip = null
 strip = neopixel.create(DigitalPin.P0, 149, NeoPixelMode.RGB)
 strip.showColor(neopixel.colors(NeoPixelColors.Black))
@@ -202,42 +202,42 @@ lista_imagenes = [
     . . . . . . . . . . . . 
     `,
 `
-    9 9 9 9 9 2 9 9 9 9 9 9 
-    9 9 9 9 1 1 1 9 9 9 9 9 
-    9 9 9 f f f f f f f 9 9 
-    9 9 9 f 1 1 1 1 1 f 9 9 
-    9 9 9 f 1 f 1 f 1 f 9 9 
-    9 9 9 f 1 1 4 4 1 f 9 9 
-    9 9 9 f 1 1 1 1 1 f 9 9 
-    9 9 9 f 1 1 1 1 1 f 9 9 
-    9 9 9 f 1 1 1 1 1 f 9 9 
-    9 9 9 f f f f f f f 9 9 
-    9 9 9 f f f 9 f f f 9 9 
-    9 9 9 4 4 4 9 4 4 4 9 9 
+    8 8 8 8 8 2 8 8 8 8 8 8 
+    8 8 8 8 1 1 1 8 8 8 8 8 
+    8 8 8 f f f f f f f 8 8 
+    8 8 8 f 1 1 1 1 1 f 8 8 
+    8 8 8 f 1 f 1 f 1 f 8 8 
+    8 8 8 f 1 1 4 4 1 f 8 8 
+    8 8 8 f 1 1 1 1 1 f 8 8 
+    8 8 8 f 1 1 1 1 1 f 8 8 
+    8 8 8 f 1 1 1 1 1 f 8 8 
+    8 8 8 f f f f f f f 8 8 
+    8 8 8 f f f 8 f f f 8 8 
+    8 8 8 4 4 4 8 4 4 4 8 8 
     `,
 `
-    9 9 9 9 9 9 9 2 9 9 9 9 
-    9 9 9 9 9 9 1 1 1 9 9 9 
-    9 9 9 f f f f f f f 9 9 
-    9 9 9 f 1 1 1 1 1 f 9 9 
-    9 9 9 f 1 f 1 f 1 f 9 9 
-    9 9 9 f 1 4 4 1 1 f 9 9 
-    9 9 9 f 1 1 1 1 1 f 9 9 
-    9 9 9 f 1 1 1 1 1 f 9 9 
-    9 9 9 f 1 1 1 1 1 f 9 9 
-    9 9 9 f f f f f f f 9 9 
-    9 9 9 f f f 9 f f f 9 9 
-    9 9 9 4 4 4 9 4 4 4 9 9 
+    8 8 8 8 8 8 8 2 8 8 8 8 
+    8 8 8 8 8 8 1 1 1 8 8 8 
+    8 8 8 f f f f f f f 8 8 
+    8 8 8 f 1 1 1 1 1 f 8 8 
+    8 8 8 f 1 f 1 f 1 f 8 8 
+    8 8 8 f 1 4 4 1 1 f 8 8 
+    8 8 8 f 1 1 1 1 1 f 8 8 
+    8 8 8 f 1 1 1 1 1 f 8 8 
+    8 8 8 f 1 1 1 1 1 f 8 8 
+    8 8 8 f f f f f f f 8 8 
+    8 8 8 f f f 8 f f f 8 8 
+    8 8 8 4 4 4 8 4 4 4 8 8 
     `,
 `
     . . . . . . . . . . . . 
     . . 5 . . 5 . . 5 . 5 . 
     . . . . . . . . . . . . 
-    . . . . . . . . 5 . 5 . 
+    . . . . . . . . 5 . . . 
     5 . 5 . . 5 . . . . . . 
     . . . . . . . 5 . . . 5 
     . . . . . . . . . . . . 
-    5 . . 5 . . 5 . . 5 . . 
+    . . . 5 . . 5 . . 5 . . 
     . . . . . . . . . . . 5 
     . 5 . . . . . . . 5 . . 
     . . . . . 5 . 5 . . . . 
@@ -247,10 +247,10 @@ lista_imagenes = [
     . 2 2 . . . . . . . . . 
     2 2 1 . . 5 . . 5 . 5 . 
     1 1 . . . . . e . . . . 
-    d f . . . . . . f 2 . . 
+    d 8 . . . . . . e 2 . . 
     d d . . . 5 . . e . . . 
-    2 2 2 . f e e e e . . 5 
-    2 2 . d . f e e e . . . 
+    2 2 2 . . e e e e . . 5 
+    2 2 . d . . e e e . . . 
     e 5 . . . . e . e 5 . . 
     2 2 2 e . . . . . . . 5 
     e e e e . . . . . 5 . . 
@@ -370,32 +370,32 @@ lista_imagenes = [
     . 2 5 5 5 8 8 5 5 5 2 . 
     `,
 `
-    4 4 4 4 4 4 4 4 4 4 4 4 
-    4 4 4 4 4 4 4 4 4 4 4 4 
-    4 4 4 4 4 4 4 4 4 4 4 4 
-    4 4 4 4 4 4 1 4 1 4 4 4 
-    4 4 4 4 4 4 4 1 1 4 4 4 
-    4 4 4 4 4 4 e 1 4 4 4 4 
-    4 4 4 4 4 4 4 f e e 4 4 
-    4 e 4 4 4 4 4 e e e 4 4 
-    4 4 e e e e e e 4 4 4 4 
-    4 4 e e e e e e 4 4 4 4 
-    4 4 e e 4 4 e e 4 4 4 4 
-    4 4 e e 4 4 e e 4 4 4 4 
+    . . . . . . . . . . . . 
+    . . . . . . . . . . . . 
+    . . . . . . . . . . . . 
+    . . . . . . 1 . 1 . . . 
+    . . . . . . . 1 1 . . . 
+    . . . . . . e 1 . . . . 
+    . . . . . . . e e e . . 
+    . e . . . . . e e e . . 
+    . . e e e e e e . . . . 
+    . . e e e e e e . . . . 
+    . . e e . . e e . . . . 
+    . . e e . . e e . . . . 
     `,
 `
-    4 4 4 4 4 4 4 4 4 4 4 4 
-    4 4 4 4 4 4 4 4 4 4 4 4 
-    4 4 4 4 4 4 4 4 4 4 4 4 
-    4 4 4 4 4 4 1 4 1 4 4 4 
-    4 4 4 4 4 4 4 1 1 4 4 4 
-    4 4 4 4 4 4 e 1 4 4 4 4 
-    4 4 4 4 4 4 4 f e 2 4 4 
-    4 e 4 4 4 4 4 e e e 4 4 
-    4 4 e e e e e e 4 4 4 4 
-    4 4 e e e e e e 4 4 4 4 
-    4 4 e e 4 4 e e 4 4 4 4 
-    4 4 e e 4 4 e e 4 4 4 4 
+    . . . . . . . . . . . . 
+    . . . . . . . . . . . . 
+    . . . . . . . . . . . . 
+    . . . . . . 1 . 1 . . . 
+    . . . . . . . 1 1 . . . 
+    . . . . . . e 1 . . . . 
+    . . . . . . . e e 2 . . 
+    . e . . . . . e e e . . 
+    . . e e e e e e . . . . 
+    . . e e e e e e . . . . 
+    . . e e . . e e . . . . 
+    . . e e . . e e . . . . 
     `,
 `
     . . . . . e e e e e . . 
@@ -482,60 +482,60 @@ lista_imagenes = [
     . . 6 6 6 3 3 6 6 6 . e 
     `,
 `
-    b b b b b 3 b b 4 4 4 b 
-    b b b b 7 7 7 b 4 4 4 b 
-    b b b 1 1 1 1 1 4 4 4 b 
-    b e 1 1 1 1 1 1 1 e b b 
-    e b 1 1 f 1 f 1 1 e b b 
-    b e 1 1 4 4 1 1 1 e b b 
-    e b b 7 2 7 2 7 b e b b 
-    b e 1 1 7 1 1 1 1 e b b 
-    b 1 1 1 2 1 1 1 1 1 b b 
-    b 1 1 1 1 1 1 1 1 1 b b 
-    b 1 1 1 1 1 1 1 1 1 b b 
-    b b 1 1 1 1 1 1 1 e b b 
+    . . . . . 3 . . 4 4 4 . 
+    . . . . 7 7 7 . 4 4 4 . 
+    . . . 1 1 1 1 1 4 4 4 . 
+    . e 1 1 1 1 1 1 1 e . . 
+    e . 1 1 f 1 f 1 1 e . . 
+    . e 1 1 4 4 1 1 1 e . . 
+    e . . 7 2 7 2 7 . e . . 
+    . e 1 1 7 1 1 1 1 e . . 
+    . 1 1 1 2 1 1 1 1 1 . . 
+    . 1 1 1 1 1 1 1 1 1 . . 
+    . 1 1 1 1 1 1 1 1 1 . . 
+    . . 1 1 1 1 1 1 1 e . . 
     `,
 `
-    b b b b b 3 b b 4 4 4 b 
-    b b b b 7 7 7 b 4 4 4 b 
-    b b b 1 1 1 1 1 4 4 4 b 
-    b e 1 1 1 1 1 1 1 e b b 
-    e b 1 1 f 1 f 1 1 e b b 
-    b e 1 1 1 4 4 1 1 e b b 
-    e b b 2 7 2 7 2 b e b b 
-    b e 1 1 1 7 1 1 1 e b b 
-    b 1 1 1 1 2 1 1 1 1 b b 
-    b 1 1 1 1 1 1 1 1 1 b b 
-    b 1 1 1 1 1 1 1 1 1 b b 
-    b b 1 1 1 1 1 1 1 e b b 
+    . . . . . 3 . . 4 4 4 . 
+    . . . . 7 7 7 . 4 4 4 . 
+    . . . 1 1 1 1 1 4 4 4 . 
+    . e 1 1 1 1 1 1 1 e . . 
+    e . 1 1 f 1 f 1 1 e . . 
+    . e 1 1 1 4 4 1 1 e . . 
+    e . . 2 7 2 7 2 . e . . 
+    . e 1 1 1 7 1 1 1 e . . 
+    . 1 1 1 1 2 1 1 1 1 . . 
+    . 1 1 1 1 1 1 1 1 1 . . 
+    . 1 1 1 1 1 1 1 1 1 . . 
+    . . 1 1 1 1 1 1 1 e . . 
     `,
 `
-    c c c c c 2 2 2 2 1 1 c 
-    c c c c 2 2 2 2 c 1 1 c 
-    c c c 2 2 2 2 2 2 c c c 
-    c c 2 2 2 2 2 2 2 2 c c 
-    c c d d d d d d d d c c 
-    c c d 4 4 4 4 4 4 d c c 
-    c c d 4 f 4 4 f 4 d c c 
-    c c d 4 4 4 4 4 4 d c c 
-    c c d 4 d d d d 4 d c c 
-    c c d d d 3 3 d d d c c 
-    c c c d d d d d d c c c 
-    c c c c d d d d c c c c 
+    . . . . . 2 2 2 2 1 1 . 
+    . . . . 2 2 2 2 . 1 1 . 
+    . . . 2 2 2 2 2 2 . . . 
+    . . 2 2 2 2 2 2 2 2 . . 
+    . . d d d d d d d d . . 
+    . . d 4 4 4 4 4 4 d . . 
+    . . d 4 f 4 4 f 4 d . . 
+    . . d 4 4 4 4 4 4 d . . 
+    . . d 4 d d d d 4 d . . 
+    . . d d d 3 3 d d d . . 
+    . . . d d d d d d . . . 
+    . . . . d d d d . . . . 
     `,
 `
-    c c c c c 2 2 2 c c c c 
-    c c c c 2 2 2 2 2 1 1 c 
-    c c c 2 2 2 2 2 2 1 1 c 
-    c c 2 2 2 2 2 2 2 2 c c 
-    c c d d d d d d d d c c 
-    c c d 4 4 4 4 4 4 d c c 
-    c c d 4 f 4 4 f 4 d c c 
-    c c d 4 4 4 4 4 4 d c c 
-    c c d 4 d d d d 4 d c c 
-    c c d d d 3 3 d d d c c 
-    c c c d d 3 3 d d c c c 
-    c c c c d d d d c c c c 
+    . . . . . 2 2 2 . . . . 
+    . . . . 2 2 2 2 2 1 1 . 
+    . . . 2 2 2 2 2 2 1 1 . 
+    . . 2 2 2 2 2 2 2 2 . . 
+    . . d d d d d d d d . . 
+    . . d 4 4 4 4 4 4 d . . 
+    . . d 4 f 4 4 f 4 d . . 
+    . . d 4 4 4 4 4 4 d . . 
+    . . d 4 d d d d 4 d . . 
+    . . d d d 3 3 d d d . . 
+    . . . d d 3 3 d d . . . 
+    . . . . d d d d . . . . 
     `,
 `
     f f f f f f f f f f f f 
@@ -566,32 +566,32 @@ lista_imagenes = [
     f f f f f f f f f f f f 
     `,
 `
-    b b b b b b b b b b b b 
-    b b b b 9 b 9 b b b b b 
-    b b b b b 9 b b b b b b 
-    9 b 9 b 9 9 9 b 9 b 9 b 
-    b 9 9 b b 9 b b 9 9 b b 
-    9 b b 9 9 9 9 9 b b 9 b 
-    b b b b 9 b 9 b b b b b 
-    9 b b 9 9 9 9 9 b b 9 b 
-    b 9 9 b b 9 b b 9 9 b b 
-    9 b 9 b 9 9 9 b 9 b 9 b 
-    b b b b b 9 b b b b b b 
-    b b b b 9 b 9 b b b b b 
+    . . . . . . . . . . . . 
+    . . . . 9 . 9 . . . . . 
+    . . . . . 9 . . . . . . 
+    9 . 9 . 9 9 9 . 9 . 9 . 
+    . 9 9 . . 9 . . 9 9 . . 
+    9 . . 9 9 9 9 9 . . 9 . 
+    . . . . 9 . 9 . . . . . 
+    9 . . 9 9 9 9 9 . . 9 . 
+    . 9 9 . . 9 . . 9 9 . . 
+    9 . 9 . 9 9 9 . 9 . 9 . 
+    . . . . . 9 . . . . . . 
+    . . . . 9 . 9 . . . . . 
     `,
 `
-    b b b b b 9 b 9 b b b b 
-    b b b b b b 9 b b b b b 
-    b 9 b 9 b 9 9 9 b 9 b 9 
-    b b 9 9 b b 9 b b 9 9 b 
-    b 9 b b 9 9 9 9 9 b b 9 
-    b b b b b 9 b 9 b b b b 
-    b 9 b b 9 9 9 9 9 b b 9 
-    b b 9 9 b b 9 b b 9 9 b 
-    b 9 b 9 b 9 9 9 b 9 b 9 
-    b b b b b b 9 b b b b b 
-    b b b b b 9 b 9 b b b b 
-    b b b b b b b b b b b b 
+    . . . . . 9 . 9 . . . . 
+    . . . . . . 9 . . . . . 
+    . 9 . 9 . 9 9 9 . 9 . 9 
+    . . 9 9 . . 9 . . 9 9 . 
+    . 9 . . 9 9 9 9 9 . . 9 
+    . . . . . 9 . 9 . . . . 
+    . 9 . . 9 9 9 9 9 . . 9 
+    . . 9 9 . . 9 . . 9 9 . 
+    . 9 . 9 . 9 9 9 . 9 . 9 
+    . . . . . . 9 . . . . . 
+    . . . . . 9 . 9 . . . . 
+    . . . . . . . . . . . . 
     `
 ]
 cont = 0
