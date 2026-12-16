@@ -9,35 +9,35 @@ function dibujaPixel (color: string) {
         strip.shift(1)
     } else if (color == "2") {
         // Rojo
-        strip.setPixelColor(0, neopixel.rgb(0, 0, 255))
+        strip.setPixelColor(0, neopixel.rgb(33, 33, 255))
         strip.shift(1)
     } else if (color == "3") {
         // Rosa
-        strip.setPixelColor(0, neopixel.rgb(75, 96, 128))
+        strip.setPixelColor(0, neopixel.rgb(147, 186, 255))
         strip.shift(1)
     } else if (color == "4") {
         // Naranja
-        strip.setPixelColor(0, neopixel.rgb(96, 48, 190))
+        strip.setPixelColor(0, neopixel.rgb(129, 53, 255))
         strip.shift(1)
     } else if (color == "5") {
         // Amarillo
-        strip.setPixelColor(0, neopixel.rgb(190, 0, 190))
+        strip.setPixelColor(0, neopixel.rgb(246, 9, 255))
         strip.shift(1)
     } else if (color == "6") {
         // Teal
-        strip.setPixelColor(0, neopixel.rgb(128, 128, 0))
+        strip.setPixelColor(0, neopixel.rgb(156, 163, 36))
         strip.shift(1)
     } else if (color == "7") {
         // Verde
-        strip.setPixelColor(0, neopixel.rgb(0, 255, 0))
+        strip.setPixelColor(0, neopixel.rgb(220, 82, 120))
         strip.shift(1)
     } else if (color == "8") {
         // Azul
-        strip.setPixelColor(0, neopixel.rgb(0, 255, 0))
+        strip.setPixelColor(0, neopixel.rgb(63, 173, 0))
         strip.shift(1)
     } else if (color == "9") {
         // Turquesa
-        strip.setPixelColor(0, neopixel.rgb(190, 190, 86))
+        strip.setPixelColor(0, neopixel.rgb(242, 255, 135))
         strip.shift(1)
     } else if (color == "a") {
         // Morado
@@ -45,14 +45,20 @@ function dibujaPixel (color: string) {
         strip.shift(1)
     } else if (color == "b") {
         // Marrón
-        strip.setPixelColor(0, neopixel.rgb(70, 61, 144))
+        strip.setPixelColor(0, neopixel.rgb(131, 159, 164))
         strip.shift(1)
-    }
-}
-function buclePrincipal () {
-    while (true) {
-        SiguienteImagen()
-        basic.pause(5000)
+    } else if (color == "c") {
+        // Morado oscuro
+        strip.setPixelColor(0, neopixel.rgb(64, 108, 92))
+        strip.shift(1)
+    } else if (color == "d") {
+        // Rosa
+        strip.setPixelColor(0, neopixel.rgb(205, 196, 229))
+        strip.shift(1)
+    } else if (color == "e") {
+        // Marrón
+        strip.setPixelColor(0, neopixel.rgb(70, 61, 145))
+        strip.shift(1)
     }
 }
 function reverse (texto: string) {
@@ -593,8 +599,7 @@ img1 = cont
 img2 = cont + 1
 tamañoPantalla = 12
 lista_colores = [
-".",
-"f",
+"0",
 "1",
 "2",
 "3",
@@ -608,13 +613,16 @@ lista_colores = [
 "b",
 "c",
 "d",
-"e"
+"e",
+"f",
+"."
 ]
 basic.forever(function () {
-    basic.showIcon(IconNames.Ghost)
-    pintaImagen(lista_imagenes[img1])
-    basic.pause(500)
-    basic.showIcon(IconNames.Skull)
-    pintaImagen(lista_imagenes[img2])
-    basic.pause(500)
+    for (let index = 0; index < 5; index++) {
+        pintaImagen(lista_imagenes[img1])
+        basic.pause(700)
+        pintaImagen(lista_imagenes[img2])
+        basic.pause(700)
+    }
+    SiguienteImagen()
 })
